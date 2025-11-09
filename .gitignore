@@ -1,0 +1,23 @@
+# Environment files
+js/config.env.js
+
+# Documentation files (excluding README.md)
+ALTERNATIVE_APIS.md
+POSTMAN_API_TESTING.md
+README_PROSPECTOR.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build files
+node_modules/
+dist/
+build/
